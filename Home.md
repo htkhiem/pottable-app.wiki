@@ -1,4 +1,4 @@
 # Documentation goes here.
 
 ## **Project Structure**
-![in vietnamese lol](http://tinypic.com/r/711t10/9)
+![](http://i65.tinypic.com/711t10.jpg)
